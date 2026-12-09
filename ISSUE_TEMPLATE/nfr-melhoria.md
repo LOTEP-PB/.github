@@ -4,7 +4,7 @@ about: Nova funcionalidade, melhoria ou requisito não funcional (performance, s
 title: "[NFR/MELHORIA] "
 labels: enhancement
 assignees: ''
-projects: seu-usuario/1
+projects: LOTEP-PB/2
 ---
 
 ### Objetivo / Problema
