@@ -1,3 +1,12 @@
+---
+name: Reportar Bug
+about: Relatar um erro ou comportamento inesperado
+title: "[BUG] "
+labels: bug
+assignees: ''
+projects: seu-usuario/1
+---
+
 ### O que aconteceu?
 Descreva o erro de forma clara.
 
