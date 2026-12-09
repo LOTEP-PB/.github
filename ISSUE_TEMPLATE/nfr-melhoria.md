@@ -1,3 +1,12 @@
+---
+name: NFR ou Melhoria
+about: Nova funcionalidade, melhoria ou requisito não funcional (performance, segurança)
+title: "[NFR/MELHORIA] "
+labels: enhancement
+assignees: ''
+projects: seu-usuario/1
+---
+
 ### Objetivo / Problema
 Qual dor isso resolve ou qual requisito técnico precisa ser atendido?
 
