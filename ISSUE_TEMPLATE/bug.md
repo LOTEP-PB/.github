@@ -4,7 +4,7 @@ about: Relatar um erro ou comportamento inesperado
 title: "[BUG] "
 labels: bug
 assignees: ''
-projects: seu-usuario/1
+projects: LOTEP-PB/2
 ---
 
 ### O que aconteceu?
